@@ -1,4 +1,4 @@
-# 👋 Ayubowan! I'm Cyber Kolla 🇱🇰
+# 👋 HI! I'm Cyber Kolla
 
 <h3 align="center">
   🖥️ CYBERSECURITY | NETWORKING | LINUX | TECHNOLOGY
