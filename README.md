@@ -39,7 +39,7 @@ Focus      : Learn. Build. Explore. Secure.
 Status     : Always Learning
 ```
 
-Ayubowan! 👋 I'm **Cyber Kolla**, a technology enthusiast from Sri Lanka.
+HI! 👋 I'm **Cyber Kolla**, a technology enthusiast from Sri Lanka.
 
 I'm passionate about cybersecurity, ethical hacking, computer networking, Linux systems and server infrastructure.
 
